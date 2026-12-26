@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+<title id="title">Rozha Hasheminezhad — Satellite communications and signal processing</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".3"><stop stop-color="#08172c"/><stop offset="1" stop-color="#103953"/></linearGradient>
+<linearGradient id="earth" x2="0" y2="1"><stop stop-color="#167481"/><stop offset=".18" stop-color="#10495f"/><stop offset="1" stop-color="#0a203b"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="300" rx="18"/></clipPath>
+<clipPath id="globe"><circle cx="993" cy="745" r="528"/></clipPath>
+<g id="sat" stroke="#90eedf" stroke-width="1.6" stroke-linejoin="round">
+<path fill="#154969" d="M-47 -9h30v18h-30z M17 -9h30v18h-30z"/>
+<path stroke-width="1" d="M-37 -9v18m10 0v-18M27 -9v18m10 0v-18M-47 0h94"/>
+<rect x="-10" y="-13" width="20" height="26" rx="3" fill="#e1fffa"/>
+<path fill="#ffc375" stroke="none" d="M-10 16 Q0 29 10 16Z"/>
+</g></defs>
+<g clip-path="url(#frame)"><rect width="1200" height="300" fill="url(#sky)"/>
+<circle cx="926" cy="290" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="925" cy="264" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="1048" cy="247" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="914" cy="159" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="185" cy="279" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="927" cy="84" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="30" cy="274" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="121" cy="22" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="495" cy="19" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="668" cy="229" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="400" cy="269" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="602" cy="259" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="1128" cy="46" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="470" cy="266" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="1153" cy="59" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="791" cy="38" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="429" cy="30" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="768" cy="207" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="149" cy="293" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="689" cy="48" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="681" cy="11" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="22" cy="34" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="997" cy="94" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="1145" cy="100" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="1042" cy="101" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="785" cy="63" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="861" cy="112" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="1181" cy="55" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="904" cy="136" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="673" cy="155" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="1193" cy="128" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="755" cy="194" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="928" cy="69" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="990" cy="73" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="324" cy="287" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="795" cy="251" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="223" cy="23" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="802" cy="135" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="1005" cy="154" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="981" cy="290" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="912" cy="131" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="1087" cy="71" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="741" cy="74" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="677" cy="271" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="287" cy="21" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="972" cy="187" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="638" cy="21" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="653" cy="73" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="1118" cy="192" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="699" cy="184" r="0.7" opacity=".5" fill="#bceff8"/>
+<circle cx="969" cy="43" r="1" opacity=".5" fill="#bceff8"/>
+<circle cx="61" cy="259" r="1.5" opacity=".5" fill="#bceff8"/>
+<circle cx="776" cy="10" r="1.5" opacity=".5" fill="#bceff8"/>
+<g fill="none" stroke="#5dd3ce" stroke-opacity=".33">
+<path d="M559 303 Q818 -45 1230 60"/><path d="M617 321 Q815 8 1220 77"/>
+<path d="M739 -20 Q823 209 1210 214" stroke-dasharray="5 7"/>
+</g>
+<circle cx="993" cy="745" r="528" fill="url(#earth)" stroke="#74edde" stroke-width="3"/>
+<g clip-path="url(#globe)" fill="none" stroke="#93fbee" opacity=".27">
+<path d="M993 217 Q753 224 483 315"/>
+<path d="M993 217 Q793 224 568 315"/>
+<path d="M993 217 Q833 224 653 315"/>
+<path d="M993 217 Q873 224 738 315"/>
+<path d="M993 217 Q913 224 823 315"/>
+<path d="M993 217 Q953 224 908 315"/>
+<path d="M993 217 Q993 224 993 315"/>
+<path d="M993 217 Q1033 224 1078 315"/>
+<path d="M993 217 Q1073 224 1163 315"/>
+<path d="M993 217 Q1113 224 1248 315"/>
+<path d="M993 217 Q1153 224 1333 315"/>
+<path d="M993 217 Q1193 224 1418 315"/>
+<path d="M993 217 Q1233 224 1503 315"/>
+<circle cx="993" cy="745" r="519"/>
+<circle cx="993" cy="745" r="506"/>
+<circle cx="993" cy="745" r="488"/>
+<circle cx="993" cy="745" r="463"/>
+</g><g stroke="#ffc375" fill="none" stroke-width="1.8" stroke-dasharray="4 6">
+<path d="M784 122L961 218L1110 94 M961 218L951 58"/></g>
+<g xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#sat" transform="translate(784 122) rotate(-30) scale(.8)"/>
+<use xlink:href="#sat" transform="translate(951 58) rotate(-9)"/>
+<use xlink:href="#sat" transform="translate(1110 94) rotate(20) scale(.76)"/></g>
+<circle cx="961" cy="218" r="14" fill="none" stroke="#ffce88" stroke-width="2"/><circle cx="961" cy="218" r="6" fill="#ffc375"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="55" y="84" font-size="17" font-weight="bold" letter-spacing="3.3" fill="#79e4d7">TELECOMMUNICATION SYSTEMS</text>
+<text x="52" y="155" font-size="48" font-weight="bold" letter-spacing="-1.7" fill="#fff">Rozha Hasheminezhad</text>
+<text x="55" y="204" font-size="23" fill="#d2e7ec">Satellite communications · Signal processing</text>
+</g><path d="M56 238h62" stroke="#ffc375" stroke-width="4"/>
+</g></svg>
