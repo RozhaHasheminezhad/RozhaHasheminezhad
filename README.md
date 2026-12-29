@@ -4,7 +4,7 @@ I’m **Rozha Hasheminezhad**, an M.Sc. student in Telecommunication Systems at 
 
 I’m looking for **PhD opportunities and research collaborations** in satellite communications, signal processing and 6G non-terrestrial networks (NTN).
 
-[Connect on LinkedIn](https://www.linkedin.com/in/rozha-hasheminezhad/) · [Explore my repositories](https://github.com/Rozhaha?tab=repositories)
+[Connect on LinkedIn](https://www.linkedin.com/in/rozha-hasheminezhad/) · [Explore my repositories](https://github.com/RozhaHasheminezhad?tab=repositories)
 
 ## Research
 
@@ -18,7 +18,7 @@ Sharing observations can improve a satellite’s channel estimate, but the chann
 
 For my Electronic Engineering thesis at IUST, I simulated a circular route in MATLAB and compared each position estimate with the known path. A Kalman filter combines GPS fixes with inertial measurements. When GPS drops out, an LSTM estimates the filter’s east and north errors from the previous 20 samples. A separate neural network estimates altitude error.
 
-[Explore the project](https://github.com/Rozhaha/Rozhaha/tree/main/bsc-gps-ins) · [MATLAB code](https://github.com/Rozhaha/Rozhaha/blob/main/bsc-gps-ins/Project_Code.m) · [Thesis (Persian)](https://github.com/Rozhaha/Rozhaha/blob/main/bsc-gps-ins/Thesis.pdf) · [Slides (Persian)](https://github.com/Rozhaha/Rozhaha/blob/main/bsc-gps-ins/Project_PP.pptx)
+[Explore the project](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/tree/main/bsc-gps-ins) · [MATLAB code](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/bsc-gps-ins/Project_Code.m) · [Thesis (Persian)](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/bsc-gps-ins/Thesis.pdf) · [Slides (Persian)](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/bsc-gps-ins/Project_PP.pptx)
 
 ## Teaching
 
