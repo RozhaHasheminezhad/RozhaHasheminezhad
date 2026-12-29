@@ -1,33 +1,40 @@
 ![Rozha Hasheminezhad — Satellite communications and signal processing](./assets/orbit.svg)
 
-**M.Sc. student in Telecommunication Systems** · Iran University of Science and Technology  
-[LinkedIn](https://www.linkedin.com/in/rozha-hasheminezhad/) &nbsp; · &nbsp; [Public repositories](https://github.com/Rozhaha?tab=repositories)
+I’m **Rozha Hasheminezhad**, an M.Sc. student in Telecommunication Systems at Iran University of Science and Technology (IUST). I study **distributed beamforming in low Earth orbit (LEO) satellite networks**.
+
+I’m looking for **PhD opportunities and research collaborations** in satellite communications, signal processing and 6G non-terrestrial networks (NTN).
+
+[Connect on LinkedIn](https://www.linkedin.com/in/rozha-hasheminezhad/) · [Explore my repositories](https://github.com/Rozhaha?tab=repositories)
 
 ## Research
 
-**How much information do satellites need to share to suppress interference together?**
+**How can satellites serve multiple users while limiting interference when each satellite knows only part of the radio channel?**
 
-I study distributed beamforming in low Earth orbit (LEO) networks. I’m interested in when a receiver should use a fresh local channel estimate and when it should wait for observations from neighboring satellites.
+Sharing observations can improve a satellite’s channel estimate, but the channel may change while the satellite waits. I use statistical signal processing, channel estimation and optimization to study when sharing information helps satellites coordinate their beams.
 
-## Featured experiment
+## Selected work
 
 ### [How long should an OFDM cyclic prefix be?](https://github.com/Rozhaha/ofdm-cyclic-prefix)
 
-In a simulated channel with three paths, the last echo arrives five samples late. Extending the prefix by just one sample changes how well the receiver recovers the transmitted symbols.
+I simulated a 64-subcarrier QPSK link in Python and NumPy. Three copies of the signal reach the receiver with delays of 0, 2 and 5 samples. Extending the prefix by one sample covers the last echo.
 
 | Cyclic prefix | RMS symbol error |
 | --- | ---: |
 | 4 samples | 0.0485 |
 | 5 samples | 2.7 × 10⁻¹⁶ |
 
-The five-sample prefix covers the channel memory. With perfect timing, a known channel and no noise, only numerical rounding error remains.
+With a five-sample prefix, the receiver discards the overlap from the previous symbol. In this noise-free simulation with perfect timing and a known channel, only rounding error remains.
 
-[Read the Python code](https://github.com/Rozhaha/ofdm-cyclic-prefix/blob/main/experiment.py) &nbsp; · &nbsp; [View the plot](https://github.com/Rozhaha/ofdm-cyclic-prefix/blob/main/prefix.png) &nbsp; · &nbsp; [Run the experiment](https://github.com/Rozhaha/ofdm-cyclic-prefix#reproduce)
+[Read the Python code](https://github.com/Rozhaha/ofdm-cyclic-prefix/blob/main/experiment.py) &nbsp; · &nbsp; [View the plot](https://github.com/Rozhaha/ofdm-cyclic-prefix/blob/main/prefix.png) &nbsp; · &nbsp; [Reproduce the results](https://github.com/Rozhaha/ofdm-cyclic-prefix#reproduce)
 
-## More of my work
+### GPS/INS navigation during a GPS outage
 
-**GPS/INS navigation** · For my undergraduate thesis, I combined Kalman filtering with an LSTM network in MATLAB. At the end of a simulated 100-second GPS outage, the revised model reduced horizontal error from 195 m to 44 m, matching the Kalman filter alone.
+For my B.Sc. thesis in Electronic Engineering at IUST, I combined a Kalman filter with an LSTM neural network in MATLAB to estimate navigation errors when GPS was unavailable.
 
-**Teaching** · I lead problem-solving sessions for Communication Systems I on sampling, Fourier analysis and analog modulation.
+After a simulated 100-second outage, the revised model’s horizontal error was **44 m**, down from **195 m** in the earlier version. The Kalman filter alone also achieved 44 m.
+
+## Teaching
+
+As a teaching assistant for **Communication Systems I**, I lead problem-solving sessions on sampling, Fourier analysis and analog modulation. I’ve also taught electric circuits, electronics and undergraduate labs.
 
 **Tools** · Python, NumPy, MATLAB, PyTorch, VHDL and Linux
