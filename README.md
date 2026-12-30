@@ -18,7 +18,7 @@ Sharing observations can improve a satellite’s channel estimate, but the chann
 
 For my Electronic Engineering thesis at IUST, I simulated a circular route in MATLAB and compared each position estimate with the known path. A Kalman filter combines GPS fixes with inertial measurements. When GPS drops out, an LSTM estimates the filter’s east and north errors from the previous 20 samples. A separate neural network estimates altitude error.
 
-[Explore the project](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/tree/main/bsc-gps-ins) · [MATLAB code](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/bsc-gps-ins/Project_Code.m) · [Thesis (Persian)](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/bsc-gps-ins/Thesis.pdf) · [Slides (Persian)](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/bsc-gps-ins/Project_PP.pptx)
+[Explore the project](https://github.com/RozhaHasheminezhad/gps-ins-navigation) · [MATLAB code](https://github.com/RozhaHasheminezhad/gps-ins-navigation/blob/main/Project_Code.m) · [Thesis (Persian)](https://github.com/RozhaHasheminezhad/gps-ins-navigation/blob/main/Thesis.pdf) · [Slides (Persian)](https://github.com/RozhaHasheminezhad/gps-ins-navigation/blob/main/Project_PP.pptx)
 
 ## Selected deep learning projects
 
