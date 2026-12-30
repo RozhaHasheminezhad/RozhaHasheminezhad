@@ -20,6 +20,12 @@ For my Electronic Engineering thesis at IUST, I simulated a circular route in MA
 
 [Explore the project](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/tree/main/bsc-gps-ins) · [MATLAB code](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/bsc-gps-ins/Project_Code.m) · [Thesis (Persian)](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/bsc-gps-ins/Thesis.pdf) · [Slides (Persian)](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/bsc-gps-ins/Project_PP.pptx)
 
+## [Deep Learning in Telecommunications](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/tree/main/deep-learning-in-telecommunications)
+
+In three PyTorch assignments, I worked with tabular data, time series and images. For the forecasting project, I compared a 12-month LSTM forecast with a simple baseline that repeats the previous year’s sales.
+
+[Forest cover classification](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/deep-learning-in-telecommunications/HW1.ipynb) · [LSTM forecasting](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/deep-learning-in-telecommunications/HW2.ipynb) · [STL-10 image classification](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/deep-learning-in-telecommunications/HW3.ipynb)
+
 ## Teaching
 
 As a teaching assistant for **Communication Systems I**, I lead problem-solving sessions on sampling, Fourier analysis and analog modulation. I’ve also taught electric circuits, electronics and undergraduate labs.
