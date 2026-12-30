@@ -20,13 +20,13 @@ For my Electronic Engineering thesis at IUST, I simulated a circular route in MA
 
 [Explore the project](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/tree/main/bsc-gps-ins) · [MATLAB code](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/bsc-gps-ins/Project_Code.m) · [Thesis (Persian)](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/bsc-gps-ins/Thesis.pdf) · [Slides (Persian)](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/blob/main/bsc-gps-ins/Project_PP.pptx)
 
-## [Selected deep learning projects](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/tree/main/deep-learning-in-telecommunications)
+## Selected deep learning projects
 
 | Project | What I investigated |
 | --- | --- |
-| [Monthly sales forecasting](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/tree/main/deep-learning-in-telecommunications/sales-forecasting-lstm) | Can a two-layer LSTM forecast a full year more accurately than repeating last year’s monthly sales? |
-| [Image classification on STL-10](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/tree/main/deep-learning-in-telecommunications/stl10-cnn) | How does validation accuracy change as a CNN learns from 4,000 labeled images? |
-| [Forest cover classification](https://github.com/RozhaHasheminezhad/RozhaHasheminezhad/tree/main/deep-learning-in-telecommunications/forest-cover-mlp) | How well can a multilayer perceptron identify seven forest cover types from terrain and soil features? |
+| [Monthly sales forecasting](https://github.com/RozhaHasheminezhad/sales-forecasting-lstm) | Can a two-layer LSTM forecast a full year more accurately than repeating last year’s monthly sales? |
+| [Image classification on STL-10](https://github.com/RozhaHasheminezhad/stl10-cnn) | How does validation accuracy change as a CNN learns from 4,000 labeled images? |
+| [Forest cover classification](https://github.com/RozhaHasheminezhad/forest-cover-mlp) | How well can a multilayer perceptron identify seven forest cover types from terrain and soil features? |
 
 ## Teaching
 
