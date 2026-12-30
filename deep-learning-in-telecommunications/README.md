@@ -1,49 +1,32 @@
-# Deep Learning in Telecommunications
+# Deep learning projects
 
-**Rozha Hasheminezhad** · PyTorch coursework
+**Rozha Hasheminezhad** · Deep Learning in Telecommunications · PyTorch
 
-These three assignments explore how the structure of the data shapes a neural network. A multilayer perceptron takes a fixed set of features, an LSTM processes observations in time order, and a convolutional network learns spatial patterns from pixels.
+### [Monthly sales forecasting with an LSTM](sales-forecasting-lstm)
 
-| Notebook | Data and task | Result |
-| --- | --- | --- |
-| [HW1 · Multilayer perceptron](HW1.ipynb) | Predict one of seven forest cover types from 54 features | 90.71% test accuracy in the original run |
-| [HW2 · Long short-term memory](HW2.ipynb) | Forecast 12 months of wholesale sales from the preceding year | The seasonal baseline had lower error in the checkpoint replay |
-| [HW3 · Convolutional network](HW3.ipynb) | Classify 64 × 64 RGB images into ten STL-10 classes | 64.70% peak validation accuracy at epoch 18 |
+I compared a recursive 12-month forecast with the same months of the previous year. The seasonal baseline had a lower mean absolute error on the revised sales data. The project includes the trained weights and a separate option for retraining.
 
-## Can the LSTM beat a seasonal forecast?
+[Notebook](sales-forecasting-lstm/sales-forecasting-lstm.ipynb) · [Forecast plot](sales-forecasting-lstm/forecast.png) · [Model weights](sales-forecasting-lstm/AlcoholSales_LSTM_best.pth)
 
-I trained a two-layer LSTM to predict the next month from a 12-month window. To forecast a full year, I fed each prediction back into the next window. The baseline uses the observed value from the same month one year earlier.
+### [Image classification on STL-10](stl10-cnn)
 
-![Monthly sales from March 2024 to February 2025. Both forecasts follow the January drop, but overestimate the sales rebound in February.](forecast.png)
+I trained a convolutional network on 4,000 labeled images. Validation accuracy peaked at **64.70%** in epoch 18, then fell to 61.90% by epoch 20.
 
-| Forecast | Mean absolute error | Root mean square error |
-| --- | ---: | ---: |
-| [Saved LSTM weights](AlcoholSales_LSTM_best.pth) | 899.6 | 1,078.7 |
-| Same month last year | 805.2 | 968.9 |
+[Notebook](stl10-cnn/stl10-cnn.ipynb) · [Training and validation curves](stl10-cnn/training.svg)
 
-Errors are in millions of US dollars. Both methods captured the sharp drop in January 2025. The seasonal baseline had smaller errors on average over these 12 months.
+### [Forest cover classification with an MLP](forest-cover-mlp)
 
-The [FRED series](https://fred.stlouisfed.org/series/S4248SM144NCEN) has been revised since the assignment. The table uses the revised observations and the original checkpoint. The original scaling bounds came from the full series, including the forecast period. Treat this as a demonstration of the saved model. For a fresh evaluation, set `retrain = True` in HW2 and run all cells. This fits the scaler on the training period only and saves new weights to `retrained.pth`.
+I used 54 map features to predict seven forest cover types across 581,012 observations. The project documents the **90.71%** test result and the effect of scaling features before the split.
 
-## How to interpret the classification results
+[Notebook](forest-cover-mlp/forest-cover-mlp.ipynb) · [Training loss](forest-cover-mlp/training.svg)
 
-**HW1** uses the [Covertype dataset](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_covtype.html) and a stratified 90/10 split. The original notebook scaled all rows before splitting, so the test set influenced the feature ranges. To remove that leakage in a new experiment, split first and fit the scaler only on the training rows.
+## Run the projects
 
-**HW3** uses 4,000 training and 1,000 validation images from [STL-10](https://cs.stanford.edu/~acoates/stl10/). Validation accuracy fell from 64.70% at epoch 18 to 61.90% at epoch 20. The separate 8,000-image test set was not scored. HW1 and HW3 retain the original coursework outputs.
-
-## Run locally
-
-Download this folder or clone the profile repository. Open a terminal in `deep-learning-in-telecommunications` and use a Python 3.12 virtual environment.
+From this directory, install the shared dependencies in a Python 3.12 virtual environment and start JupyterLab.
 
 ```bash
 python -m pip install -r requirements.txt
 python -m jupyter lab
 ```
 
-Open any notebook and run its cells in order. CPU execution is supported. HW1 and HW3 use CUDA when available.
-
-- **HW1** downloads Covertype on first use and trains for 20 epochs.
-- **HW2** runs with the included weights by default. Keep the `.pth` file beside the notebook. It downloads the series from FRED unless a local `Alcohol sales.csv` is present. The CSV needs the columns `observation_date` and `S4248SM144NCEN` and uninterrupted monthly values from January 1992 through February 2025.
-- **HW3** downloads the large STL-10 binary archive on first use. To reuse an existing copy, place the extracted `stl10_binary` folder under `data/`.
-
-The public notebooks use portable paths. HW2 aligns predictions with the final 12 observed months, adds a seasonal comparison and keeps retraining separate from the uploaded checkpoint.
+Open a project folder, select its notebook and run the cells in order. Each project page lists the data it needs. All three support CPU execution.
