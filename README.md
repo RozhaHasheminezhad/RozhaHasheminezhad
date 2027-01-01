@@ -1,32 +1,36 @@
 ![Rozha Hasheminezhad — Satellite communications and signal processing](./assets/orbit.svg)
 
-I’m **Rozha Hasheminezhad**, an M.Sc. student in Telecommunication Systems at Iran University of Science and Technology (IUST). I study **distributed beamforming in low Earth orbit (LEO) satellite networks**.
+I’m **Rozha Hasheminezhad**, an M.Sc. student in Telecommunication Systems at Iran University of Science and Technology (IUST). My research focuses on **low Earth orbit (LEO) satellite communications, cooperative signal processing and 6G non-terrestrial networks (NTN)**.
 
-I’m looking for **PhD opportunities and research collaborations** in satellite communications, signal processing and 6G non-terrestrial networks (NTN).
+I’m seeking PhD opportunities in wireless communications, signal processing and satellite networks.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/rozha-hasheminezhad/) · [Explore my repositories](https://github.com/RozhaHasheminezhad?tab=repositories)
 
-## Research
+## Current research
 
-**How can satellites serve multiple users while limiting interference when each satellite knows only part of the radio channel?**
+How can multiple satellites cooperate to maintain reliable uplink communications when channel information is incomplete and interference is present?
 
-Sharing observations can improve a satellite’s channel estimate, but the channel may change while the satellite waits. I use statistical signal processing, channel estimation and optimization to study when sharing information helps satellites coordinate their beams.
+My ongoing research explores distributed beamforming, multi-satellite channel estimation and interference mitigation in multi-user LEO systems. I’m interested in statistical signal processing, optimization and the trade-offs between local observations and information shared across satellites.
 
-## B.Sc. thesis · GPS/INS navigation during GPS outages
+**Research interests:** LEO satellite communications · 6G NTN · Distributed beamforming · Channel estimation · Interference mitigation · Statistical signal processing
 
-**How far does a position estimate drift when GPS goes silent for 100 seconds?**
+## Selected projects
 
-For my Electronic Engineering thesis at IUST, I simulated a circular route in MATLAB and compared each position estimate with the known path. A Kalman filter combines GPS fixes with inertial measurements. When GPS drops out, an LSTM estimates the filter’s east and north errors from the previous 20 samples. A separate neural network estimates altitude error.
+### [GPS/INS navigation during GPS outages](https://github.com/RozhaHasheminezhad/gps-ins-navigation) · B.Sc. thesis
 
-[Explore the project](https://github.com/RozhaHasheminezhad/gps-ins-navigation) · [MATLAB code](https://github.com/RozhaHasheminezhad/gps-ins-navigation/blob/main/Project_Code.m) · [Thesis (Persian)](https://github.com/RozhaHasheminezhad/gps-ins-navigation/blob/main/Thesis.pdf) · [Slides (Persian)](https://github.com/RozhaHasheminezhad/gps-ins-navigation/blob/main/Project_PP.pptx)
+For my Electronic Engineering thesis at IUST, I built a MATLAB simulation of GPS/INS sensor fusion. I compared Kalman filtering with a neural-network correction approach during a simulated 100-second GPS outage. The LSTM estimates horizontal position errors, and a separate neural network estimates altitude error. The comparison motivated my interest in understanding when additional observations or learned models improve estimation under uncertainty.
 
-## Selected deep learning projects
+The repository includes a reproducible simulation, a trajectory figure, and a description of the evaluation and its limitations.
 
-| Project | What I investigated |
+[Explore the project](https://github.com/RozhaHasheminezhad/gps-ins-navigation) · [MATLAB code](https://github.com/RozhaHasheminezhad/gps-ins-navigation/blob/main/Project_Code.m)
+
+### Deep learning coursework
+
+| Project | Research skills demonstrated |
 | --- | --- |
-| [Monthly sales forecasting](https://github.com/RozhaHasheminezhad/sales-forecasting-lstm) | Can a two-layer LSTM forecast a full year more accurately than repeating last year’s monthly sales? |
-| [Image classification on STL-10](https://github.com/RozhaHasheminezhad/stl10-cnn) | How does validation accuracy change as a CNN learns from 4,000 labeled images? |
-| [Forest cover classification](https://github.com/RozhaHasheminezhad/forest-cover-mlp) | How well can a multilayer perceptron identify seven forest cover types from terrain and soil features? |
+| [Monthly sales forecasting](https://github.com/RozhaHasheminezhad/sales-forecasting-lstm) | Sequential modeling, LSTM, error metrics and comparison against a seasonal baseline |
+| [Image classification on STL-10](https://github.com/RozhaHasheminezhad/stl10-cnn) | CNNs, model training and validation, reproducible notebooks |
+| [Forest cover classification](https://github.com/RozhaHasheminezhad/forest-cover-mlp) | Multilayer perceptrons, multiclass classification and evaluation limitations |
 
 ## Teaching
 
